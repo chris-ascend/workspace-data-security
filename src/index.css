@@ -1,0 +1,27 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    color-scheme: light;
+  }
+
+  body {
+    background-color: #f6f7f2;
+    color: #102556;
+    -webkit-font-smoothing: antialiased;
+    font-family: 'articulat-cf', 'Inter', system-ui, -apple-system, sans-serif;
+  }
+}
+
+@layer utilities {
+  .scrollbar-thin {
+    scrollbar-width: thin;
+    scrollbar-color: rgb(209 213 219) transparent;
+  }
+
+  .card {
+    @apply bg-white border border-gray-200 rounded-xl;
+  }
+}

@@ -1,0 +1,206 @@
+{
+  "generatedAt": "2026-05-01T16:29:52.008Z",
+  "source": "demo",
+  "portfolioTrend": [
+    {
+      "label": "4w ago",
+      "avg": 81
+    },
+    {
+      "label": "3w ago",
+      "avg": 82
+    },
+    {
+      "label": "2w ago",
+      "avg": 83
+    },
+    {
+      "label": "Last week",
+      "avg": 84
+    },
+    {
+      "label": "This week",
+      "avg": 85
+    }
+  ],
+  "firms": [
+    {
+      "slug": "ODC",
+      "name": "Orcutt | Cordova",
+      "scores": {
+        "accessControl": 91,
+        "pipelineIntegrity": 100,
+        "auditTrail": 88,
+        "compliance": 95,
+        "overall": 94
+      },
+      "issues": [
+        {
+          "severity": "medium",
+          "category": "Access Control",
+          "message": "2 inactive accounts still enabled (60d+)"
+        }
+      ]
+    },
+    {
+      "slug": "LMC",
+      "name": "LM CPA",
+      "scores": {
+        "accessControl": 78,
+        "pipelineIntegrity": 94,
+        "auditTrail": 100,
+        "compliance": 90,
+        "overall": 90
+      },
+      "issues": [
+        {
+          "severity": "high",
+          "category": "Access Control",
+          "message": "6 users without MFA"
+        },
+        {
+          "severity": "medium",
+          "category": "Access Control",
+          "message": "3 over-privileged admins (no activity in 30d)"
+        }
+      ]
+    },
+    {
+      "slug": "PVA",
+      "name": "PVA & Associates",
+      "scores": {
+        "accessControl": 95,
+        "pipelineIntegrity": 72,
+        "auditTrail": 82,
+        "compliance": 88,
+        "overall": 84
+      },
+      "issues": [
+        {
+          "severity": "high",
+          "category": "Pipeline Integrity",
+          "message": "ETL validation failure rate 8.4% (threshold: 2%)"
+        },
+        {
+          "severity": "medium",
+          "category": "Audit Trail",
+          "message": "74% of records have a created_by_id (audit trail gap)"
+        }
+      ]
+    },
+    {
+      "slug": "MEA",
+      "name": "Meadows & Associates",
+      "scores": {
+        "accessControl": 55,
+        "pipelineIntegrity": 60,
+        "auditTrail": 40,
+        "compliance": 65,
+        "overall": 54
+      },
+      "issues": [
+        {
+          "severity": "critical",
+          "category": "Pipeline Integrity",
+          "message": "ETL validation failure rate 14.2% (threshold: 2%)"
+        },
+        {
+          "severity": "critical",
+          "category": "Pipeline Integrity",
+          "message": "3 soft-deleted records accessed after deletion flag"
+        },
+        {
+          "severity": "high",
+          "category": "Audit Trail",
+          "message": "No audit log events in the last 7 days — logging may be broken"
+        },
+        {
+          "severity": "high",
+          "category": "Access Control",
+          "message": "9 users without MFA"
+        },
+        {
+          "severity": "medium",
+          "category": "Compliance",
+          "message": "2 deletion requests approaching SLA breach"
+        }
+      ]
+    },
+    {
+      "slug": "TRN",
+      "name": "Tran Group",
+      "scores": {
+        "accessControl": 88,
+        "pipelineIntegrity": 97,
+        "auditTrail": 93,
+        "compliance": 100,
+        "overall": 94
+      },
+      "issues": [
+        {
+          "severity": "medium",
+          "category": "Access Control",
+          "message": "1 inactive account still enabled (60d+)"
+        }
+      ]
+    },
+    {
+      "slug": "KPX",
+      "name": "Keppler Xact",
+      "scores": {
+        "accessControl": 100,
+        "pipelineIntegrity": 100,
+        "auditTrail": 96,
+        "compliance": 100,
+        "overall": 99
+      },
+      "issues": []
+    },
+    {
+      "slug": "SLV",
+      "name": "Silverton Advisory",
+      "scores": {
+        "accessControl": 82,
+        "pipelineIntegrity": 89,
+        "auditTrail": 77,
+        "compliance": 85,
+        "overall": 83
+      },
+      "issues": [
+        {
+          "severity": "medium",
+          "category": "Audit Trail",
+          "message": "2 bulk export events in the last 30 days"
+        },
+        {
+          "severity": "medium",
+          "category": "Access Control",
+          "message": "4 users without MFA"
+        }
+      ]
+    },
+    {
+      "slug": "BRT",
+      "name": "Bright Stone CPAs",
+      "scores": {
+        "accessControl": 70,
+        "pipelineIntegrity": 85,
+        "auditTrail": 88,
+        "compliance": 73,
+        "overall": 79
+      },
+      "issues": [
+        {
+          "severity": "high",
+          "category": "Access Control",
+          "message": "7 users without MFA"
+        },
+        {
+          "severity": "medium",
+          "category": "Compliance",
+          "message": "12 records past 7-year retention window not archived"
+        }
+      ]
+    }
+  ]
+}
